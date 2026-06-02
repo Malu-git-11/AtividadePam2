@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark theme -->
+    <color name="background">#0F0F1A</color>
+    <color name="card_background">#1A1A2E</color>
+    <color name="input_background">#1A1A2E</color>
+
+    <!-- Primary brand color -->
+    <color name="primary">#7C6AF7</color>
+    <color name="accent">#F7C96A</color>
+
+    <!-- Text colors -->
+    <color name="text_primary">#EEEEFF</color>
+    <color name="text_secondary">#8888AA</color>
+
+    <!-- Gender colors -->
+    <color name="female_color">#FF6B9D</color>
+    <color name="male_color">#6BAAFF</color>
+
+    <!-- Divider -->
+    <color name="divider">#2A2A4A</color>
+
+    <!-- System -->
+    <color name="colorPrimary">#7C6AF7</color>
+    <color name="colorPrimaryVariant">#5A48D4</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorSecondary">#F7C96A</color>
+    <color name="colorOnSecondary">#000000</color>
+    <color name="colorSurface">#1A1A2E</color>
+    <color name="colorOnSurface">#EEEEFF</color>
+    <color name="colorBackground">#0F0F1A</color>
+    <color name="colorOnBackground">#EEEEFF</color>
+    <color name="colorError">#FF5252</color>
+    <color name="colorOnError">#FFFFFF</color>
+</resources>
